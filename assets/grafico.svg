@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#0b1020"/>
+<text x="40" y="44" fill="#e8ecf8" font-size="24" font-weight="bold">Sky brightness (SQM) by site — darker is higher</text>
+<rect x="70" y="298.0" width="105" height="52.0" rx="10" fill="#818cf8"/>
+<text x="122" y="270.0" fill="#e0e7ff" font-size="17" font-weight="bold" text-anchor="middle">18.10</text>
+<text x="122" y="290.0" fill="#a5b4fc" font-size="15" text-anchor="middle">Bortle 9</text>
+<text x="122" y="376" fill="#9aa7c7" font-size="14" text-anchor="middle">City rooftop</text>
+<rect x="235" y="217.6" width="105" height="132.4" rx="10" fill="#818cf8"/>
+<text x="287" y="189.6" fill="#e0e7ff" font-size="17" font-weight="bold" text-anchor="middle">19.80</text>
+<text x="287" y="209.6" fill="#a5b4fc" font-size="15" text-anchor="middle">Bortle 6</text>
+<text x="287" y="376" fill="#9aa7c7" font-size="14" text-anchor="middle">Suburb park</text>
+<rect x="400" y="165.6" width="105" height="184.4" rx="10" fill="#818cf8"/>
+<text x="452" y="137.6" fill="#e0e7ff" font-size="17" font-weight="bold" text-anchor="middle">20.90</text>
+<text x="452" y="157.6" fill="#a5b4fc" font-size="15" text-anchor="middle">Bortle 5</text>
+<text x="452" y="376" fill="#9aa7c7" font-size="14" text-anchor="middle">Small town edge</text>
+<rect x="565" y="142.0" width="105" height="208.0" rx="10" fill="#818cf8"/>
+<text x="617" y="114.0" fill="#e0e7ff" font-size="17" font-weight="bold" text-anchor="middle">21.40</text>
+<text x="617" y="134.0" fill="#a5b4fc" font-size="15" text-anchor="middle">Bortle 4</text>
+<text x="617" y="376" fill="#9aa7c7" font-size="14" text-anchor="middle">Serra do Cipó looko</text>
+<rect x="730" y="116.0" width="105" height="234.0" rx="10" fill="#818cf8"/>
+<text x="782" y="88.0" fill="#e0e7ff" font-size="17" font-weight="bold" text-anchor="middle">21.95</text>
+<text x="782" y="108.0" fill="#a5b4fc" font-size="15" text-anchor="middle">Bortle 2</text>
+<text x="782" y="376" fill="#9aa7c7" font-size="14" text-anchor="middle">High desert</text>
+<line x1="40" y1="350" x2="870" y2="350" stroke="#818cf8" stroke-width="3"/>
+</svg>
